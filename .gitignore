@@ -1,0 +1,73 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Pytest
+# ==============================
+.pytest_cache/
+.pytest_cache_*/
+
+# ==============================
+# Playwright
+# ==============================
+playwright/.cache/
+test-results/
+playwright-report/
+blob-report/
+
+# ==============================
+# Test Reports
+# ==============================
+reports/*
+!reports/.gitkeep
+
+# ==============================
+# Coverage
+# ==============================
+htmlcov/
+.coverage
+coverage.xml
+
+# ==============================
+# IDE / Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak

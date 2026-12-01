@@ -1,0 +1,34 @@
+OrangeHRM-QA-Automation/
+│
+├── docs/
+│   ├── test-strategy.md
+│   ├── test-plan.md
+│   ├── functional-analysis.md
+│   └── test-scenarios.md
+│
+├── test-cases/
+│   └── test-cases.xlsx
+│
+├── bug-reports/
+│   ├── README.md
+│   └── BUG-TEMPLATE.md
+│
+├── automation/
+│   ├── tests/
+│   │   ├── test_auth.py
+│   │   ├── test_pim.py
+│   │   └── test_leave.py
+│   │
+│   ├── pages/
+│   │   ├── login_page.py
+│   │   ├── employee_page.py
+│   │   └── leave_page.py
+│   │
+│   └── conftest.py
+│
+├── reports/
+│
+├── requirements.txt
+├── pytest.ini
+├── .gitignore
+└── README.md
